@@ -4,3 +4,8 @@
 *.ptx
 *.cubin
 *.fatbin
+bin/
+bin-*/
+runs/
+.venv/
+__pycache__/

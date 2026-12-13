@@ -69,8 +69,8 @@ Status: ✅ written · 🚧 next · ⬜ planned
 | # | Lesson | Key ideas | Runs on |
 |---|---|---|---|
 | 00 | ✅ [GEMM baselines](lessons/00_gemm_baselines) | Test harness, cuBLAS reference, naive → smem-tiled → register-tiled GEMM, roofline, measuring TFLOP/s | A100 |
-| 01 | ⬜ Tensor cores, the synchronous way | `mma.sync.m16n8k16`, fragment layouts, `ldmatrix`, smem bank conflicts, XOR swizzle | A100 |
-| 02 | ⬜ Ampere async copies | `cp.async`, commit/wait groups, multi-stage software pipelining | A100 |
+| 01 | ✅ [Tensor cores, the synchronous way](lessons/01_tensor_cores) | `mma.sync.m16n8k16`, fragment layouts, `ldmatrix`, smem bank conflicts, XOR swizzle | A100 |
+| 02 | 🚧 Ampere async copies | `cp.async`, commit/wait groups, multi-stage software pipelining | A100 |
 
 Why start here: every Hopper idea is a fix for a bottleneck you can only feel
 after writing the older version. Lesson 02 is the first "asynchronous matmul";
